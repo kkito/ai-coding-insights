@@ -2,6 +2,8 @@
 
 > 使用 CLI + Skill 替代 MCP，节省 Code Agent 的 Token 消耗
 
+**发布日期：2026-03-07**
+
 ---
 
 ## Token 消耗太多、包月仍不够用吗？

@@ -2,6 +2,8 @@
 
 > Use CLI + Skill to replace MCP, saving Code Agent Token consumption
 
+**Published: 2026-03-07**
+
 ---
 
 ## Token Consumption Too High - Monthly Plan Not Enough?
